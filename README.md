@@ -79,8 +79,6 @@ curl -X POST http://127.0.0.1:8000/summarize \
   -d '{"dialogue": "Amanda: I baked cookies. Do you want some?\nJerry: Sure!"}'
 ```
 
-> The summary above is an example. Replace it with a real output from your model.
-
 ## How the Model Was Trained
 
 1. Cleaned the SAMSum data (removed missing values, HTML tags, URLs and extra spaces) and removed validation/test dialogues that also appear in the train set.
